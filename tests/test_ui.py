@@ -14,7 +14,5 @@ def test_add_client(page: Page):
     page.get_by_role("button", name="Add client").click()
     expect(page.get_by_text("Ana Test")).to_be_visible()
     page.reload()
-    expect (page.get_by_text("Ana Test")).to_be_visible()
-    expect (page.get_by_text('ana@example.com')).to_be_visible()
-
-
+    expect(page.get_by_text("Ana Test")).to_be_visible()
+    expect(page.get_by_text("ana@example.com")).to_be_visible()
